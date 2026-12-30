@@ -1,0 +1,1 @@
+Queries a Neovim Unix socket for active keymaps during log rotation checks and prints conflict summary counts, honoring a -q quiet mode.
